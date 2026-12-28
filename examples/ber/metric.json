@@ -1,0 +1,1 @@
+{"name":"Relative BER drop","baseline":"E1","proposed":"E2","field":"ber","where":{"snr_db":15},"formula":"relative_drop","unit":"fraction","digits":1,"vary":["algorithm"],"used_in":["Table 1","Abstract"]}

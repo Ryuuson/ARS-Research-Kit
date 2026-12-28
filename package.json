@@ -1,0 +1,35 @@
+{
+  "name": "ars-research-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Track research evidence, experiment runs and CSV metrics in Codex.",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ryuuson/ARS-Research-Kit.git"
+  },
+  "bin": {
+    "ars-research-kit": "bin/cli.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin/cli.cjs",
+    "SKILL.md",
+    "ars.py",
+    "records.py",
+    "执行说明.md",
+    "skills.lock.json",
+    "install.py",
+    "README.zh-CN.md",
+    "docs",
+    "examples/ber",
+    "NOTICE.md",
+    "CONTRIBUTING.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node tests/cli.cjs && node bin/cli.cjs test-engine"
+  }
+}

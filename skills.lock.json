@@ -1,0 +1,108 @@
+{
+  "version": "1.0.0",
+  "python": {
+    "common": [
+      "nature-academic-search==0.3.5",
+      "PyMuPDF==1.28.2",
+      "PyYAML>=6,<7",
+      "matplotlib>=3.8,<4",
+      "pandas>=2,<3"
+    ],
+    "statistics": [
+      "pingouin==0.7.0",
+      "scipy==1.18.1",
+      "statsmodels==0.15.0",
+      "pandas",
+      "matplotlib",
+      "seaborn"
+    ]
+  },
+  "sources": [
+    {
+      "repo": "Imbad0202/academic-research-skills-codex",
+      "commit": "39d047c8d671970c560029b7a4c8b69b75efc1ea",
+      "paths": [
+        "skills/academic-research-suite"
+      ]
+    },
+    {
+      "repo": "CloudWave818/ieee-skills",
+      "commit": "ee30fda73e76b93ede86c07b90bcd09319a50f16",
+      "paths": [
+        "skills/_shared",
+        "skills/ieee-citation",
+        "skills/ieee-experiment",
+        "skills/ieee-figure-table",
+        "skills/ieee-latex",
+        "skills/ieee-paper-reader",
+        "skills/ieee-polishing",
+        "skills/ieee-response",
+        "skills/ieee-reviewer",
+        "skills/ieee-summarize",
+        "skills/ieee-writing"
+      ]
+    },
+    {
+      "repo": "Yuan1z0825/nature-skills",
+      "commit": "f8896bc3cd762aedb1cd5297174574ea9e36da18",
+      "paths": [
+        "skills/nature-figure",
+        "skills/nature-ref-verifier",
+        "skills/nature-reviewer",
+        "skills/nature-writing",
+        "skills/nature-shared"
+      ]
+    },
+    {
+      "repo": "917Dhj/DeepPaperNote",
+      "commit": "a4ed73cb7940a67c0c2a4e60022ffc798fe22fc3",
+      "paths": [
+        "skills/deeppapernote"
+      ]
+    },
+    {
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "files": [
+        "SKILL.md",
+        "references/assumptions_and_diagnostics.md",
+        "references/bayesian_statistics.md",
+        "references/effect_sizes_and_power.md",
+        "references/reporting_standards.md",
+        "references/test_selection_guide.md",
+        "scripts/assumption_checks.py"
+      ],
+      "commit": "e4e38c16181e688f379e7fbe287a9fae882b447d",
+      "paths": [
+        "skills/statistical-analysis"
+      ]
+    },
+    {
+      "repo": "cpt13-g/clarify-research-idea",
+      "commit": "1f8334d144b39f9fb029293d26e1dc16196212d2",
+      "paths": [
+        ".agents/skills/clarify-research-idea"
+      ]
+    },
+    {
+      "repo": "Master-cai/Research-Paper-Writing-Skills",
+      "commit": "77e7c2c1ba06f7d71844873147665437a03aac1b",
+      "paths": [
+        "research-paper-writing"
+      ]
+    },
+    {
+      "repo": "wp-a/nature-academic-search",
+      "commit": "b1159bf4db385b066aa9c53130e6710c12d42a59",
+      "paths": [
+        "plugins/nature-academic-search/skills/nature-academic-search"
+      ]
+    },
+    {
+      "repo": "Kiterlin/anti-defensive-writing",
+      "commit": "f516147d017a3fe43ae99192cb89d8261b0c8679",
+      "paths": [
+        "skill/anti-defensive-writing"
+      ]
+    }
+  ]
+}
